@@ -1,0 +1,10 @@
+{
+  "name": "chief-kit",
+  "version": "1.9.0",
+  "description": "Team status pane: live builders (model, effort, tokens, current step), team usage, and what your team's sessions are doing. Off until /chief-kit switches it on in a session.",
+  "author": {
+    "name": "kikotrinidad"
+  },
+  "types": "./types/index.d.ts",
+  "license": "MIT"
+}

@@ -1,0 +1,7 @@
+node_modules/
+.claude-plugin/types/
+*/.claude-plugin/types/
+*/tsconfig.json
+
+# Local notes for this machine, never published
+*.local.md

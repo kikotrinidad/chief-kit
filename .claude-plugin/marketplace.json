@@ -1,0 +1,13 @@
+{
+  "name": "chief",
+  "description": "chief-kit, a live status pane for Claude Code sessions and their subagents.",
+  "owner": {
+    "name": "kikotrinidad"
+  },
+  "plugins": [
+    {
+      "name": "chief-kit",
+      "source": "./chief-kit"
+    }
+  ]
+}
