@@ -3,6 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![chief-kit 1.9.0](https://img.shields.io/badge/chief--kit-1.9.0-blue)](CHANGELOG.md)
 [![Status: beta](https://img.shields.io/badge/status-beta-orange)](CHANGELOG.md)
+[![Video: what chief-kit is](https://img.shields.io/badge/video-what%20it%20is%20(1%3A40)-red?logo=youtube)](https://youtube.com/shorts/0cWVIhrLfh4)
 
 **See what your Claude Code helpers and sessions are doing, and what they cost.** A pane beside the chat shows
 each helper (subagent) live: its model, its tokens and ≈ $, how full its context is, and the step it's on now. It
